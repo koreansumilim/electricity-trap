@@ -1,0 +1,17 @@
+{
+  "name": "누진레이더 — 전기요금 누진제 함정 · 가전 추가요금 계산기",
+  "short_name": "누진레이더",
+  "description": "2027년 1분기 연료비조정단가(+5.0원)까지 반영한 주택용 전기요금 누진제 계산기. 200·400·450·1,000kWh 경계 점프와 전기장판·온풍기·에어컨 등 가전 추가요금을 바로 계산.",
+  "lang": "ko",
+  "dir": "ltr",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#FFF8E8",
+  "theme_color": "#FFF8E8",
+  "icons": [
+    { "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable" }
+  ]
+}
